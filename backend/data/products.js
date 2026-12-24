@@ -1,0 +1,48 @@
+const products = [
+  {
+    id: "truffle",
+    name: "Chocolate Truffle Cake",
+    category: "Cakes",
+    flavour: "Chocolate",
+    price: 650,
+    description: "Rich chocolate cake layered with smooth chocolate ganache.",
+    featured: true,
+    inStock: true,
+    imageKey: "truffle",
+  },
+  {
+    id: "cupcakes",
+    name: "Vanilla Cupcakes",
+    category: "Cupcakes",
+    flavour: "Vanilla",
+    price: 250,
+    description: "Soft and fluffy vanilla cupcakes with creamy frosting.",
+    featured: false,
+    inStock: true,
+    imageKey: "cupcakes",
+  },
+  {
+    id: "brownies",
+    name: "Fudgy Brownies",
+    category: "Brownies",
+    flavour: "Chocolate",
+    price: 180,
+    description: "Deliciously rich and gooey chocolate brownies.",
+    featured: false,
+    inStock: true,
+    imageKey: "brownies",
+  },
+  {
+    id: "cookies",
+    name: "Choco Chip Cookies",
+    category: "Cookies",
+    flavour: "Chocolate",
+    price: 150,
+    description: "Freshly baked crispy cookies loaded with chocolate chips.",
+    featured: false,
+    inStock: true,
+    imageKey: "cookies",
+  },
+];
+
+module.exports = products;
