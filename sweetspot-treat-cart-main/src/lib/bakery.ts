@@ -4,9 +4,9 @@ import truffle from "@/assets/truffle.jpg";
 import cupcakes from "@/assets/cupcakes.jpg";
 import brownies from "@/assets/brownies.jpg";
 import cookies from "@/assets/cookies.jpg";
-import blackForestImg from "@/assets/flavours/black-forest.svg";
-import whiteForestImg from "@/assets/flavours/white-forest.svg";
-import redVelvetImg from "@/assets/flavours/red-velvet.svg";
+import blackForestImg from "@/assets/flavours/black-forest.jpg";
+import whiteForestImg from "@/assets/flavours/white-forest.jpg";
+import redVelvetImg from "@/assets/flavours/red-velvet.webp";
 import butterscotchImg from "@/assets/flavours/butterscotch.svg";
 import strawberryImg from "@/assets/flavours/strawberry.svg";
 import pineappleImg from "@/assets/flavours/pineapple.svg";
@@ -14,7 +14,7 @@ import mangoImg from "@/assets/flavours/mango.svg";
 import oreoImg from "@/assets/flavours/oreo.svg";
 import ferreroImg from "@/assets/flavours/ferrero-rocher.svg";
 import blueberryImg from "@/assets/flavours/blueberry.svg";
-import comboImg from "@/assets/flavours/combo.svg";
+import comboImg from "@/assets/flavours/combo.jpg";
 
 export { bakeryContact };
 
