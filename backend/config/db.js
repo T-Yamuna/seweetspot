@@ -21,7 +21,10 @@ async function connectDB() {
   }
 
   try {
-    await mongoose.connect(config.mongodbUri);
+    await mongoose.connect(config.mongodbUri, {
+      family: 4,
+      serverSelectionTimeoutMS: 15000,
+    });
     dbConnected = true;
     console.log("[SweetSpot DB] Connected to MongoDB Atlas.");
     return true;
